@@ -83,7 +83,7 @@
 - [**Revenue Improvement Analysis Project**](https://github.com/Enpewww/Revenue_Improvement_Analysis_Project)  
   *Performed data cleaning, exploration, and visualization to provide actionable insights for increasing revenue streams.*
 - [**Tableau Dashboard**](https://public.tableau.com/app/profile/luthfi.nadyan.putra/viz/Dashboard_17478305213680/VisualizationDashboard?publish=yes)
-  *Above link is provided for Tableau Dashboard deployment*
+  *Above link is provided for Tableau Dashboard deployment.*
 
 ### 🤖 Machine Learning and Deep Learning (Data Science)
 - [**Credify: Loan Risk Detection Classification**](https://github.com/Enpewww/Credify_Loan_Detection)  
