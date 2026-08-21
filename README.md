@@ -73,8 +73,8 @@
 ## Projects:
 
 ### 🛠️ Data Engineering
-- [**de_datapipeline**](https://github.com/Enpewww/de_datapipeline)  
-  *Built an end-to-end YouTube analytics ELT pipeline orchestrated with Apache Airflow (CeleryExecutor + Redis), extracting video statistics from the YouTube Data API, modeling them into staging → core PostgreSQL schemas, validating data quality with Soda Core, and shipping changes via a Docker + GitHub Actions CI/CD pipeline with automated pytest unit/integration/E2E tests.*
+- [**Extract-Load-Transform (ELT): Simulating Automation ELT with Validation and End-to-End CI-CD Project**](https://github.com/Enpewww/de_datapipeline)  
+*Built an end-to-end YouTube analytics ELT pipeline orchestrated with Apache Airflow (CeleryExecutor + Redis), extracting video statistics from the YouTube Data API, modeling them into staging → core PostgreSQL schemas, validating data quality with Soda Core, and shipping changes via a Docker + GitHub Actions CI/CD pipeline with automated pytest unit/integration/E2E tests.*
 
 - [**Database Management & Airflow Project**](https://github.com/Enpewww/Database_Management_Airflow_Project)  
   *Built a complete ETL pipeline using PostgreSQL, Apache Airflow, and DAG scheduling for structured data modeling and workflow automation.*
