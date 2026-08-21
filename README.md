@@ -38,6 +38,7 @@
 ![Great Expectations](https://img.shields.io/badge/-GREAT%20EXPECTATIONS-0D47A1?style=for-the-badge)
 ![Feature Engine](https://img.shields.io/badge/-FEATURE--ENGINE-FBC02D?style=for-the-badge)
 ![Category Encoders](https://img.shields.io/badge/-CATEGORY%20ENCODERS-5E35B1?style=for-the-badge)
+![Soda Core](https://img.shields.io/badge/-SODA%20CORE-4CAF50?style=for-the-badge)
 
 <!-- Ensemble Learning -->
 ![XGBoost](https://img.shields.io/badge/-XGBOOST-AA0000?style=for-the-badge&logo=xgboost)
@@ -62,19 +63,34 @@
 ![Apache Airflow](https://img.shields.io/badge/-APACHE%20AIRFLOW-017CEE?style=for-the-badge&logo=apacheairflow)
 ![ElasticSearch](https://img.shields.io/badge/-ELASTICSEARCH-005571?style=for-the-badge&logo=elasticsearch)
 ![VS Code](https://img.shields.io/badge/-VISUAL%20STUDIO%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode)
+![DBeaver](https://img.shields.io/badge/-DBEAVER-382923?style=for-the-badge&logo=dbeaver)
+![Redis](https://img.shields.io/badge/-REDIS-DC382D?style=for-the-badge&logo=redis)
+![Celery](https://img.shields.io/badge/-CELERY-37814A?style=for-the-badge&logo=celery)
+![GitHub Actions](https://img.shields.io/badge/-GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions)
+![Docker Hub](https://img.shields.io/badge/-DOCKER%20HUB-2496ED?style=for-the-badge&logo=docker)
+![Pytest](https://img.shields.io/badge/-PYTEST-0A9EDC?style=for-the-badge&logo=pytest)
 
-## Project:
+## Projects:
+
+### 🛠️ Data Engineering
+- [**de_datapipeline**](https://github.com/Enpewww/de_datapipeline)  
+  *Built an end-to-end YouTube analytics ELT pipeline orchestrated with Apache Airflow (CeleryExecutor + Redis), extracting video statistics from the YouTube Data API, modeling them into staging → core PostgreSQL schemas, validating data quality with Soda Core, and shipping changes via a Docker + GitHub Actions CI/CD pipeline with automated pytest unit/integration/E2E tests.*
+
 - [**Database Management & Airflow Project**](https://github.com/Enpewww/Database_Management_Airflow_Project)  
   *Built a complete ETL pipeline using PostgreSQL, Apache Airflow, and DAG scheduling for structured data modeling and workflow automation.*
 
+### 📊 Data Analyst
+- [**Revenue Improvement Analysis Project**](https://github.com/Enpewww/Revenue_Improvement_Analysis_Project)  
+  *Performed data cleaning, exploration, and visualization to provide actionable insights for increasing revenue streams.*
+- [**Tableau Dashboard**](https://public.tableau.com/app/profile/luthfi.nadyan.putra/viz/Dashboard_17478305213680/VisualizationDashboard?publish=yes)
+  *Above link is provided for Tableau Dashboard deployment*
+
+### 🤖 Machine Learning and Deep Learning (Data Science)
 - [**Credify: Loan Risk Detection Classification**](https://github.com/Enpewww/Credify_Loan_Detection)  
   *Developed a classification model to assess and predict credit loan risks, improving risk management strategies.*
 
 - [**E-commerce Profit Prediction**](https://github.com/Enpewww/Ecommerce_Profit_Prediction)  
   *Built a regression model to forecast profitability across e-commerce segments using multiple machine learning algorithms.*
-
-- [**Revenue Improvement Analysis Project**](https://github.com/Enpewww/Revenue_Improvement_Analysis_Project)  
-  *Performed data cleaning, exploration, and visualization to provide actionable insights for increasing revenue streams.*
 
 - [**Waste Management Classification Project Using VGG16**](https://github.com/Enpewww/Waste_Management_Classification_Project)  
   *Implemented a CNN-based deep learning model to classify waste images and support smart waste management systems.*
