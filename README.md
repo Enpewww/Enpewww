@@ -84,9 +84,8 @@
 
 ### 🛠️ Data Engineering
 - [**BigQuery Integration ELT Pipeline (YouTube Data API → BigQuery → Looker Studio)**](https://github.com/Enpewww/bigquery_integration_ELT)  
-  *Turned raw YouTube channel metrics into an automated cloud analytics pipeline. Orchestrated three chained Apache Airflow DAGs to ingest daily video statistics from the YouTube Data API v3, batch-load and model `staging` → `core` tables directly inside Google BigQuery via SQL (parsing ISO-8601 durations and classifying `Normal`, `Short`, and `Unavailable` videos), enforce data quality across both layers with Soda Core BigQuery, monitor table health via a `bq` CLI script, run Pytest suites in Docker + GitHub Actions CI/CD, and surface channel insights in a Looker Studio infographic dashboard.*
-  ↳ [**Looker Studio Dashboard**]
-(https://datastudio.google.com/u/0/reporting/efd8bad2-3b74-4609-8577-e70f7b3f038c/page/YKoEG) 
+  *Turned raw YouTube channel metrics into an automated cloud analytics pipeline. Orchestrated three chained Apache Airflow DAGs to ingest daily video statistics from the YouTube Data API v3, batch-load and model `staging` → `core` tables directly inside Google BigQuery via SQL (parsing ISO-8601 durations and classifying `Normal`, `Short`, and `Unavailable` videos), enforce data quality across both layers with Soda Core BigQuery, monitor table health via a `bq` CLI script, run Pytest suites in Docker + GitHub Actions CI/CD, and surface channel insights in a Looker Studio infographic dashboard.*  
+  ↳ [**Looker Studio Dashboard**](https://datastudio.google.com/u/0/reporting/efd8bad2-3b74-4609-8577-e70f7b3f038c/page/YKoEG)
 
 - [**Extract-Load-Transform (ELT): Simulating Automation ELT with Validation and End-to-End CI-CD Project**](https://github.com/Enpewww/de_datapipeline)  
   *Built an end-to-end YouTube analytics ELT pipeline orchestrated with Apache Airflow (CeleryExecutor + Redis), extracting video statistics from the YouTube Data API, modeling them into `staging` → `core` PostgreSQL schemas, validating data quality with Soda Core, and shipping changes via a Docker + GitHub Actions CI/CD pipeline with automated pytest unit, integration, and E2E tests.*
