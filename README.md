@@ -6,7 +6,7 @@
 <h1 align="center">👋 Hi there, I'm Luthfi Nadyan Putra</h1>
 <p align="center">
   Economics Graduate | Data Engineering & Data Science Enthusiast<br/>
-  Passionate about Cloud ELT Pipelines, Data Warehousing, Analytics, and Machine Learning & Deep Learning
+  Passionate about Cloud ELT Pipelines, dbt & DuckDB Data Warehousing, Analytics, and Machine Learning & Deep Learning
 </p>
 
 ---
@@ -18,6 +18,8 @@
 ![Bash](https://img.shields.io/badge/-BASH-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ## ☁️ Cloud, Data Warehousing & Orchestration
+![dbt](https://img.shields.io/badge/-DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/-DUCKDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/-GOOGLE%20CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/-GOOGLE%20BIGQUERY-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Google Cloud Storage](https://img.shields.io/badge/-CLOUD%20STORAGE-4285F4?style=for-the-badge&logo=googlecloudstorage&logoColor=white)
@@ -83,6 +85,9 @@
 ## 🚀 Projects
 
 ### 🛠️ Data Engineering
+- [**Retail Data Warehouse — dbt & DuckDB Medallion ELT Platform**](https://github.com/Enpewww/DBT_DUCKDB_DATAWAREHOUSE)  
+  *Built a production-style Retail Data Warehouse using dbt-core, DuckDB, Python, and Apache Airflow (Docker Compose + PostgreSQL), modeling a five-schema Medallion + Kimball Star Schema architecture (`raw` → `silver` → `snapshots` → `gold` → `mart`; 14 dbt models, 3 SCD Type 2 snapshots, 4 reusable macros). Handles deterministic deduplication, 72-hour rolling lookback incremental `MERGE` for late-arriving updates (zero duplicate inflation), Unknown Member (`-1`) surrogate keys for orphan FKs, strict `IDR`/`USD` currency separation, JSON-backed quarantine isolation, SHA-256 schema drift checks, 158 dbt data tests + 20 Python verification tests (100% Bronze-to-Gold reconciliation), per-run `run_id` CSV alerting, and a self-contained recovery-aware HTML Data Quality dashboard (`ACTIVE` vs. `RECOVERED`).*
+
 - [**BigQuery Integration ELT Pipeline (YouTube Data API → BigQuery → Looker Studio)**](https://github.com/Enpewww/bigquery_integration_ELT)  
   *Turned raw YouTube channel metrics into an automated cloud analytics pipeline. Orchestrated three chained Apache Airflow DAGs to ingest daily video statistics from the YouTube Data API v3, batch-load and model `staging` → `core` tables directly inside Google BigQuery via SQL (parsing ISO-8601 durations and classifying `Normal`, `Short`, and `Unavailable` videos), enforce data quality across both layers with Soda Core BigQuery, monitor table health via a `bq` CLI script, run Pytest suites in Docker + GitHub Actions CI/CD, and surface channel insights in a Looker Studio infographic dashboard.*  
   ↳ [**Looker Studio Dashboard**](https://datastudio.google.com/u/0/reporting/efd8bad2-3b74-4609-8577-e70f7b3f038c/page/YKoEG)
